@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <%- include('partials/head.ejs') %>
+<body>
+    <h1>The Solar System</h1>
+    <%- include('partials/nav.ejs') %>
+    <h2><%= title %></h2>
+
+    <img src="<%= image %>"
+         alt="NASA Astronomy Picture of the Day"
+         style="max-width: 600px; max-height: 100%;">
+
+    <p  class="planetInfo"><%= description %></p>
+</body>
+<%- include('partials/footer.ejs') %>
+</html>
